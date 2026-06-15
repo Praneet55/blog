@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Insights & Ideas - An editorial journal on technology, design, and developer craftsmanship.">
+  <title>Insights & Ideas | An Editorial Tech Journal</title>
+  <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Reading progress bar -->
+  <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+  <!-- Soft spotlight that follows the mouse (Subtle, low-opacity warm glow) -->
+  <div class="editorial-spotlight" id="editorial-spotlight"></div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="main-header">
+    <div class="header-container">
+      <a href="#home" class="logo">
+        <span class="logo-text">Insights</span>
+      </a>
+      
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links-wrapper">
+        <div class="nav-indicator" id="nav-indicator"></div>
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#articles" class="nav-link" data-section="articles">Articles</a>
+        <a href="#guides" class="nav-link" data-section="guides">Guides</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-secondary search-toggle-btn" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+        <button class="btn btn-primary subscribe-btn-trigger">Subscribe</button>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div class="mobile-nav-dropdown" id="mobile-dropdown">
+      <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+      <a href="#articles" class="mobile-nav-link" data-section="articles">Articles</a>
+      <a href="#guides" class="mobile-nav-link" data-section="guides">Guides</a>
+      <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+      <div class="mobile-nav-actions">
+        <button class="btn btn-primary btn-block subscribe-btn-trigger">Subscribe</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <!-- Slow-moving abstract organic background shapes -->
+    <div class="abstract-shape shape-1"></div>
+    <div class="abstract-shape shape-2"></div>
+    
+    <!-- Floating paper-cutout style elements (parallax reactive) -->
+    <div class="paper-cutout cutout-1 parallax-element" data-speed="2"></div>
+    <div class="paper-cutout cutout-2 parallax-element" data-speed="-1.5"></div>
+    <div class="paper-cutout cutout-3 parallax-element" data-speed="1"></div>
+
+    <div class="hero-content">
+      <span class="hero-meta">Volume III / Issue I</span>
+      <h1 class="hero-title">Insights & Ideas</h1>
+      <p class="hero-subtitle">Thoughts on technology, design, and the craft of software development.</p>
+    </div>
+  </section>
+
+  <!-- Editorial Main Divider -->
+  <div class="container">
+    <hr class="editorial-divider">
+  </div>
+
+  <!-- Articles Content Section -->
+  <div class="container main-layout" id="articles">
+    
+    <!-- Left: Blog Posts Column -->
+    <main class="posts-column">
+      
+      <!-- Featured Post -->
+      <section class="featured-section reveal-on-scroll">
+        <article class="featured-card">
+          <!-- Dynamic Image Reveal Mask -->
+          <div class="featured-image-wrapper reveal-mask">
+            <span class="featured-ribbon">Featured Essay</span>
+            <img src="assets/featured_editorial.png" alt="Elegant workspace sketches and technical details" class="featured-img" loading="lazy">
+          </div>
+          <div class="featured-content">
+            <div class="post-meta">
+              <span class="post-category category-engineering">Engineering Craft</span>
+              <span class="meta-dot"></span>
+              <span class="post-read-time">10 min read</span>
+            </div>
+            <h2 class="featured-title">Building a High-Performance Real-Time Analytics Engine from Scratch</h2>
+            <p class="featured-summary">How we scaled our stream ingestion pipeline to process over 1.25 billion requests per day with sub-millisecond latencies, leveraging modern architectures and custom buffer strategies.</p>
+            <div class="post-footer">
+              <div class="post-author">
+                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                <div class="author-details">
+                  <span class="author-name">Sarah Jenkins</span>
+                  <span class="post-date">June 14, 2026</span>
+                </div>
+              </div>
+              <a href="#" class="btn btn-text-arrow">
+                <span>Read Article</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Category Filter Tabs -->
+      <section class="filter-section reveal-on-scroll">
+        <div class="filter-container">
+          <button class="filter-btn active" data-category="all">All Stories</button>
+          <button class="filter-btn" data-category="ai">Artificial Intelligence</button>
+          <button class="filter-btn" data-category="design">Web Design</button>
+          <button class="filter-btn" data-category="architecture">System Architecture</button>
+        </div>
+      </section>
+
+      <!-- Blog Grid (3 Sample Posts) -->
+      <section class="posts-grid reveal-on-scroll" id="blog-posts-grid">
+        
+        <!-- Post 1: Future of AI -->
+        <article class="post-card" data-category="ai">
+          <div class="post-image-wrapper reveal-mask">
+            <img src="assets/workspace_editorial.png" alt="Workspace with notebook and laptop representing future of AI" class="post-img" loading="lazy">
+          </div>
+          <div class="post-card-body">
+            <div class="post-card-meta">
+              <span class="post-category category-ai">AI & ML</span>
+              <span class="meta-dot"></span>
+              <span class="post-read-time">6 min read</span>
+            </div>
+            <h3 class="post-card-title">The Future of AI Development: Beyond Large Language Models</h3>
+            <p class="post-card-excerpt">Exploring agentic workflows, multi-modal reasoning engines, and the paradigm shift from prompt engineering to direct software synthesis.</p>
+            <div class="post-footer">
+              <div class="post-author">
+                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                <div class="author-details">
+                  <span class="author-name">Alex Rivera</span>
+                  <span class="post-date">June 12, 2026</span>
+                </div>
+              </div>
+              <a href="#" class="btn btn-text-arrow">
+                <span>Read</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Post 2: Web Design Trends -->
+        <article class="post-card" data-category="design">
+          <div class="post-image-wrapper reveal-mask">
+            <img src="assets/team_editorial.png" alt="Team meeting collaborating around a wooden table" class="post-img" loading="lazy">
+          </div>
+          <div class="post-card-body">
+            <div class="post-card-meta">
+              <span class="post-category category-design">Web Design</span>
+              <span class="meta-dot"></span>
+              <span class="post-read-time">5 min read</span>
+            </div>
+            <h3 class="post-card-title">Modern Web Design Trends: Embracing Dynamic Depth</h3>
+            <p class="post-card-excerpt">A dive into spatial UI layouts, interactive organic design, typography systems, and content-first web interfaces.</p>
+            <div class="post-footer">
+              <div class="post-author">
+                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                <div class="author-details">
+                  <span class="author-name">Elena Rostova</span>
+                  <span class="post-date">June 08, 2026</span>
+                </div>
+              </div>
+              <a href="#" class="btn btn-text-arrow">
+                <span>Read</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Post 3: System Design -->
+        <article class="post-card" data-category="architecture">
+          <div class="post-image-wrapper reveal-mask">
+            <img src="assets/developer_editorial.png" alt="Developer working at a bright desk studio" class="post-img" loading="lazy">
+          </div>
+          <div class="post-card-body">
+            <div class="post-card-meta">
+              <span class="post-category category-architecture">Architecture</span>
+              <span class="meta-dot"></span>
+              <span class="post-read-time">8 min read</span>
+            </div>
+            <h3 class="post-card-title">Why Developers Should Learn System Design Early</h3>
+            <p class="post-card-excerpt">Thinking in terms of scale, fault-tolerance, caching boundaries, and network topologies is no longer just for Principal Architects.</p>
+            <div class="post-footer">
+              <div class="post-author">
+                <div class="author-avatar" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                <div class="author-details">
+                  <span class="author-name">Marcus Vance</span>
+                  <span class="post-date">June 05, 2026</span>
+                </div>
+              </div>
+              <a href="#" class="btn btn-text-arrow">
+                <span>Read</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Right: Sidebar (Desktop Only) -->
+    <aside class="sidebar-column reveal-on-scroll">
+      
+      <!-- Search Box Widget -->
+      <div class="sidebar-widget widget-search">
+        <h4 class="widget-title">Search</h4>
+        <div class="search-input-wrapper">
+          <input type="text" placeholder="Search the journal..." class="search-field">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </div>
+      </div>
+
+      <!-- Categories Widget -->
+      <div class="sidebar-widget widget-categories">
+        <h4 class="widget-title">Subjects</h4>
+        <ul class="categories-list">
+          <li>
+            <a href="#" class="category-item" data-target-category="all">
+              <span class="category-name">All Stories</span>
+              <span class="category-count">4</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="category-item" data-target-category="ai">
+              <span class="category-name">Artificial Intelligence</span>
+              <span class="category-count">1</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="category-item" data-target-category="design">
+              <span class="category-name">Web Design</span>
+              <span class="category-count">1</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="category-item" data-target-category="architecture">
+              <span class="category-name">System Architecture</span>
+              <span class="category-count">1</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Editorial Timeline Widget -->
+      <div class="sidebar-widget widget-timeline">
+        <h4 class="widget-title">Chronology</h4>
+        <div class="timeline-container">
+          
+          <div class="timeline-item">
+            <div class="timeline-badge">Jun 14</div>
+            <div class="timeline-content">
+              <h5 class="timeline-post-title">Building a High-Performance Ingestion Engine</h5>
+              <p class="timeline-post-summary">How we process over 1.25 billion requests daily with sub-millisecond buffers.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">Jun 12</div>
+            <div class="timeline-content">
+              <h5 class="timeline-post-title">The Future of AI Development</h5>
+              <p class="timeline-post-summary">Exploring agentic execution boundaries and code synthesis models.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">Jun 08</div>
+            <div class="timeline-content">
+              <h5 class="timeline-post-title">Modern Web Design Depth</h5>
+              <p class="timeline-post-summary">Spatial interface panels and responsive editorial details.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">Jun 05</div>
+            <div class="timeline-content">
+              <h5 class="timeline-post-title">Why Learn System Design Early</h5>
+              <p class="timeline-post-summary">Developing architectural layouts, scaling boundaries, and cash caching limits.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Newsletter Subscription Box -->
+      <div class="sidebar-widget widget-newsletter">
+        <h4 class="newsletter-title">Subscribe to Insights</h4>
+        <p class="newsletter-desc">Receive thoughtful letters, guides, and engineering updates directly in your inbox.</p>
+        <form class="newsletter-form" id="sidebar-newsletter">
+          <input type="email" placeholder="you@example.com" class="newsletter-input" required>
+          <button type="submit" class="btn btn-primary btn-block newsletter-submit-btn">Subscribe</button>
+        </form>
+        <!-- Success toast -->
+        <div class="newsletter-message" id="newsletter-status"></div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <div class="container">
+    <hr class="editorial-divider">
+  </div>
+
+  <!-- Guides Section -->
+  <section id="guides" class="container guides-section reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-meta">Technical Handbooks</span>
+      <h2 class="section-title">Guides & Checklists</h2>
+      <p class="section-subtitle">Deep dive technical manuals and cheatsheets built for optimization.</p>
+    </div>
+    
+    <div class="guides-grid">
+      <!-- Guide Card 1 -->
+      <div class="guide-card">
+        <span class="guide-num">01</span>
+        <h3 class="guide-title">Mastering CSS Grid & Layout Boundaries</h3>
+        <p class="guide-desc">Build flexible, high-performance web structures using native container queries and subgrid patterns.</p>
+        <div class="guide-meta">
+          <span class="guide-duration">5 min read</span>
+          <a href="#" class="btn-text-arrow">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+      </div>
+
+      <!-- Guide Card 2 -->
+      <div class="guide-card">
+        <span class="guide-num">02</span>
+        <h3 class="guide-title">A Pragmatic Guide to REST, GraphQL, & gRPC</h3>
+        <p class="guide-desc">Analyze network latency differences, schema validation techniques, and compression protocols for real-time APIs.</p>
+        <div class="guide-meta">
+          <span class="guide-duration">7 min read</span>
+          <a href="#" class="btn-text-arrow">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+      </div>
+
+      <!-- Guide Card 3 -->
+      <div class="guide-card">
+        <span class="guide-num">03</span>
+        <h3 class="guide-title">Understanding Core Web Vitals & INP</h3>
+        <p class="guide-desc">Maximize page-speed optimizations, optimize interaction latency targets, and eliminate offscreen render calculations.</p>
+        <div class="guide-meta">
+          <span class="guide-duration">4 min read</span>
+          <a href="#" class="btn-text-arrow">Explore <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <hr class="editorial-divider">
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="container about-section reveal-on-scroll">
+    <div class="about-card">
+      <div class="about-content">
+        <span class="about-meta">Who We Are</span>
+        <h2 class="about-title">About Insights.dev</h2>
+        <p class="about-desc">
+          Insights.dev is an independent design and system engineering journal exploring how modern engineering systems are structured, built, and visualised.
+        </p>
+        <p class="about-desc">
+          We strip away corporate hype to focus purely on the architectural principles and layouts that drive modern software design and publication.
+        </p>
+        
+        <!-- Animated Count-Up Numbers Statistics Section -->
+        <div class="about-stats" id="stats-section">
+          <div class="stat-item">
+            <span class="stat-num" data-target="50">0</span><span class="stat-plus">+ Articles</span>
+            <span class="stat-label">Published Essays</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="10">0</span><span class="stat-plus">K+ Readers</span>
+            <span class="stat-label">Weekly Audience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="100">0</span><span class="stat-plus">% Craft</span>
+            <span class="stat-label">Quality Threshold</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-editorial-quote">
+        <blockquote>
+          "Simplicity is the ultimate sophistication. Editorial craftsmanship isn't about what you add, but what you have the restraint to omit."
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="logo-text">Insights</span>
+        <p class="footer-desc">Handcrafted essays for developers, designers, and software architects.</p>
+      </div>
+      <div class="footer-social-links">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="RSS Feed">RSS Feed</a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Insights.dev. Published quarterly. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="scripts.js"></script>
+</body>
+</html>
